@@ -11,3 +11,4 @@ SQLAlchemy==2.0.15
 imbalanced-learn==0.10.1
 missingno==0.5.1
 utils==1.0.1
+xgboost==1.7.5
